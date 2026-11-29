@@ -12,3 +12,5 @@ python-docx>=1.1.0
 lmscan>=0.6.0
 # Optional Supabase integration
 supabase>=2.4.0
+# Vercel serverless adapter for FastAPI
+mangum>=0.17.0
